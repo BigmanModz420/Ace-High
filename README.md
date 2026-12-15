@@ -8,7 +8,7 @@ A mod menu for **Red Dead Redemption 2** on a jailbroken PS4 — **with a PS5 ba
 
 Made by **BigmanModz420**.
 
-**Version 1.3** — see [Releases](https://github.com/BigmanModz420/Ace-High/releases)
+**Version 1.4** — see [Releases](https://github.com/BigmanModz420/Ace-High/releases)
 for what changed.
 
 > **Ace-High** — depending on the context, this might mean *first-class and respected*,
@@ -237,7 +237,7 @@ Not finished. Listed so you know they are missing on purpose.
 | | What happened |
 |---|---|
 | **Auto ride** | Several versions tried. None would follow the road or the GPS line properly, so it was taken out rather than shipped half working. |
-| **Honor** | No way found to set it. |
+| **Honor** | **Fixed by [ricardoofnl](https://github.com/ricardoofnl/cowboy-menu).** His find, not mine. Set it in **Player → Honor**. |
 | **Horse animations while riding** | They only play when you are off the horse — the riding system overrides them. |
 | **Some wagons** | A few wagon names come back as a bad model and will not spawn. |
 | **Some models** | A few come out invisible when you change into them. Send the name and it gets removed. |
